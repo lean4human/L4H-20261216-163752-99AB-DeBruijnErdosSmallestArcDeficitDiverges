@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-163752-99AB-DeBruijnErdosSmallestArcDeficitDiverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ff7d8509ee1640c51d9d10fca431f1654c1d38866e4553f9f0ccfe9c172b8960",
+      "source": {
+        "revision": "4db9159ce5012a5630233e5d53afe879f94e38a9",
+        "path": "README.md",
+        "sha256": "61d3340fa61336f32cad52b3858f6a8be3d83bdedf54ad40bfa043120468d99d",
+        "authors": [
+          "N. G. de Bruijn",
+          "Paul Erdős"
+        ],
+        "locator": "Section 6, p. 17 (parallel p. 49), second expression in the conjecture, in the normalization explicitly restated by Korsky v2, §1, pp. 2–3. Definitions in §1, p. 14 (parallel p. 46).",
+        "prior_credit": "De Bruijn and Erdős proved the upper bound in equation (4.3). They credit T. van Aardenne-Ehrenfest with independently finding the proof in §4. Samuel Korsky states the normalized divergence explicitly and proves its affirmative answer in arXiv:2609.07196v2, Theorem 1.1 and §8, using Halász’s planar discrepancy theorem."
+      },
+      "reading": {
+        "en": {
+          "statement": "Define the optimal constant by\n\n$$\\lambda_r=\\sup_a\\liminf_{n\\to\\infty} nm_n^{(r)}(a).$$\n\nThe deficit $r-\\lambda_r$ tends to $+\\infty$ as $r$ runs through the positive integers. Equivalently, for every real $K$ there exists an integer $R\\ge1$ such that $\\lambda_r<r-K$ for every integer $r\\ge R$.",
+          "title": "De Bruijn and Erdős’s conjecture on divergence of the smallest consecutive-arc deficit",
+          "value": "Formalize the growing deficit of the optimal minimal arc span relative to the average baseline, keeping the inner lower limit and the outer supremum."
+        },
+        "zh": {
+          "statement": "定义最优常数\n\n$$\\lambda_r=\\sup_a\\liminf_{n\\to\\infty} nm_n^{(r)}(a).$$\n\n当正整数 $r$ 趋于无穷时，差额 $r-\\lambda_r$ 趋于 $+\\infty$。等价地，对每个实数 $K$，存在正整数 $R$，使每个整数 $r\\ge R$ 都满足 $\\lambda_r<r-K$。",
+          "title": "德布鲁因–埃尔德什关于圆周最小连续弧长差额趋于无穷的猜想",
+          "value": "形式化平均基准与最优最小弧长之间日益增长的差额，保留内层下极限和外层上确界。"
+        }
+      }
+    }
+  }
 }
